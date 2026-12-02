@@ -1,0 +1,17 @@
+# Local overrides & environment
+config/database.local.php
+.env
+.env.*
+
+# Runtime logs & uploaded user files (keep directory structure & .htaccess)
+storage/logs/*.log
+storage/private_uploads/sk/*
+!storage/private_uploads/sk/.gitkeep
+public/uploads/avatars/*
+!public/uploads/avatars/.gitkeep
+
+# Tooling & OS artifacts
+.playwright-cli/
+.DS_Store
+Thumbs.db
+desktop.ini
